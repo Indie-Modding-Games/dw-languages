@@ -94,7 +94,7 @@ tech.help_first: "Tech."
 tech.help_second: "hulp"
 # The help page of the change view (game_menu.c: renderDigimonMovesView, MENU_STATE 8): the two hints, split where
 # the page draws a technique cell and the key of the confirm action.
-tech.help_select_before: "Select - kies"
+tech.help_select_before: "Kiezen - kies"
 tech.help_select_after: "om tech. te kiezen"
 tech.help_cancel_before: "Annuleren -"
 tech.help_cancel_after: "tech. uitzetten"

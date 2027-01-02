@@ -93,8 +93,8 @@ tech.help_first: "招式"
 tech.help_second: "說明"
 # The help page of the change view (game_menu.c: renderDigimonMovesView, MENU_STATE 8): the two hints, split where
 # the page draws a technique cell and the key of the confirm action.
-tech.help_select_before: "Select - 選擇"
-tech.help_select_after: "以選擇招式"
+tech.help_select_before: "裝備 - 選擇"
+tech.help_select_after: "以裝備招式"
 tech.help_cancel_before: "取消 -"
 tech.help_cancel_after: "取消選擇招式"
 tech.power: "威力"
