@@ -3,6 +3,7 @@
 Every text of [dw-engine](https://github.com/Indie-Modding-Games/dw-engine) games, in 27 languages.
 
 - `packs/game_texts/localization/<language>`: the interface: menus, options, battles, cards, the world map.
+  `orion.yaml` has what only the windows of [dw-ui-modern](https://github.com/Indie-Modding-Games/dw-ui-modern) say.
 - `packs/game_texts/text/<language>`: items the engine adds.
 - `packs/<language>-translation`: the story, the names and the signs of one language.
 
